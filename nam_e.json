@@ -1,15 +1,18 @@
 {
-  "ban": { "cat": "Moderation", "use": "`/ban @user [reason]`", "desc": "Bans the mentioned user from the server.", "col": "#E74C3C" },
-  "kick": { "cat": "Moderation", "use": "`/kick @user [reason]`", "desc": "Kicks the mentioned user from the server.", "col": "#E74C3C" },
-  "timeout": { "cat": "Moderation", "use": "`/timeout @user [duration] use lift to remove timeout`", "desc": "Times out a user, preventing them from sending messages for a set duration.", "col": "#E74C3C" },
-  "clear": { "cat": "Moderation", "use": "`/clear <amount>`", "desc": "Deletes the specified number of messages in the channel.", "col": "#E74C3C" },
-  "invitelog-set": { "cat": "Moderation", "use": "`/invitelog-set #channel`", "desc": "Sets the channel where invite logs will be sent.", "col": "#E74C3C" },
-
-  "meme": { "cat": "Fun", "use": "`/meme`", "desc": "Sends a random meme from the internet.", "col": "#F1C40F" },
+  "_categories": {
+    "Moderation": "ban, kick, timeout, clear, invitelog-set",
+    "Fun": "meme, jokes, neko",
+    "Utility": "userinfo, serverinfo, avatar"
+  },
+  "ban": { "cat": "Moderation", "use": "`/ban @user [reason]`", "desc": "Bans the mentioned user.", "col": "#E74C3C" },
+  "kick": { "cat": "Moderation", "use": "`/kick @user [reason]`", "desc": "Kicks the mentioned user.", "col": "#E74C3C" },
+  "timeout": { "cat": "Moderation", "use": "`/timeout @user [duration]`", "desc": "Times out a user.", "col": "#E74C3C" },
+  "clear": { "cat": "Moderation", "use": "`/clear <amount>`", "desc": "Deletes messages.", "col": "#E74C3C" },
+  "invitelog-set": { "cat": "Moderation", "use": "`/invitelog-set #channel`", "desc": "Sets the invite log channel.", "col": "#E74C3C" },
+  "meme": { "cat": "Fun", "use": "`/meme`", "desc": "Sends a random meme.", "col": "#F1C40F" },
   "jokes": { "cat": "Fun", "use": "`/jokes`", "desc": "Tells a random joke.", "col": "#F1C40F" },
   "neko": { "cat": "Fun", "use": "`/neko`", "desc": "Sends a random neko image.", "col": "#F1C40F" },
-
-  "userinfo": { "cat": "Utility", "use": "`/userinfo [@user]`", "desc": "Shows information about a user (or yourself if no user is mentioned).", "col": "#3498DB" },
-  "serverinfo": { "cat": "Utility", "use": "`/serverinfo`", "desc": "Displays information about the current server.", "col": "#3498DB" },
-  "avatar": { "cat": "Utility", "use": "`/avatar [@user]`", "desc": "Displays the avatar of a user (or yourself).", "col": "#3498DB" }
-    }
+  "userinfo": { "cat": "Utility", "use": "`/userinfo [@user]`", "desc": "Shows user info.", "col": "#3498DB" },
+  "serverinfo": { "cat": "Utility", "use": "`/serverinfo`", "desc": "Shows server info.", "col": "#3498DB" },
+  "avatar": { "cat": "Utility", "use": "`/avatar [@user]`", "desc": "Shows a user's avatar.", "col": "#3498DB" }
+}
